@@ -1,0 +1,6 @@
+references/_raw_export/
+*.json
+!config.example.json
+*.tmp
+temp_body*.txt
+config.json

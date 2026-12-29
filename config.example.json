@@ -1,0 +1,46 @@
+{
+  "skill_name": "outlook-business-reply",
+  "owner_display_name": "你的名字或短落款（例如：小明 / Alex）",
+  "days_back": 180,
+  "max_export_per_category": 60,
+  "internal_domains": [
+    "@yourcompany.com",
+    "group-affiliate"
+  ],
+  "categories": {
+    "default": "zh",
+    "detect_japanese_kana": true,
+    "japanese_internal": "ja_internal",
+    "japanese_external": "ja_external",
+    "split_default_by_internal": false
+  },
+  "excel_tracker": {
+    "enabled": true,
+    "location": "desktop",
+    "custom_path": "",
+    "basename": "你的案件信件追蹤表檔名（不含副檔名）",
+    "extensions": [
+      ".xlsx",
+      ".xlsm"
+    ],
+    "sheet_name": "Sheet1",
+    "start_row": 3,
+    "item_column": "A",
+    "target_columns": {
+      "G": "對客戶",
+      "H": "對供應商"
+    },
+    "skip_values": [
+      "0",
+      "0.0",
+      "#N/A"
+    ]
+  },
+  "formatting": {
+    "font_family": "'Meiryo', 'Microsoft JhengHei', 'Segoe UI Emoji', sans-serif",
+    "font_size": "10.5pt",
+    "line_height": "1.5",
+    "keep_outlook_signature": false,
+    "ai_footer": ""
+  }
+}
